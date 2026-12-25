@@ -1,19 +1,12 @@
-# a6m3-zero-pto43-standalone
-Lockheed/Mitsubishi A6M3 Zero Model 32 (Hamp) para DCS - standalone compatible con PTO'43 Modpack
-[PTO'43] Mitsubishi A6M3 Model 32 "Hamp" - credits
+# Credits - [PTO'43] A6M3 Model 32 "Hamp" (EFM)
 
-# PTO'43 A6M3 M32 Hamp (EFM Beta 1.0)
+- **Airframe**: derived from "A6m3" by manilov.ap (https://skfb.ly/YKWP), CC BY 4.0
+  (http://creativecommons.org/licenses/by/4.0/). Reworked and split for DCS.
+- **Cockpit**: started from the FlightGear A6M2 cockpit and the seat of the FlightGear Aichi M6A by Emmanuel
+  Baranger (GNU GPL v2, see COPYING). Several levers, handles and needles come from the REISEN52 (A6M5) mod and
+  belong to its author. Reworked by Team PTO '43 with new parts and textures.
+- **Team PTO '43**: flight model (Zero_EFM.dll), systems, cockpit scripts, damage model, textures, liveries and DCS
+  integration. Hawkeye helped with the cockpit, programming and textures.
 
-Mitsubishi A6M3 Model 32 "Hamp" aircraft for DCS, by Team PTO '43.
-
-## Credits
-
-The original airframe geometry comes from the "A6m3" model by manilov.ap
-(https://skfb.ly/YKWP), licensed under CC BY 4.0
-(http://creativecommons.org/licenses/by/4.0/). That geometry was changed
-and split for DCS (EDM export), so it is a derivative work.
-
-Everything else is original work by Team PTO '43: the cockpit, all animations,
-textures, objects, gauges and instruments, control surfaces, flaps, gear and
-gear doors, wheel spin, procedural propeller, pilot, UV and material fixes, and
-the liveries.
+If something here is yours and the credit is missing or wrong, please open an issue. The source files of the parts
+under the GNU GPL can also be requested there.
