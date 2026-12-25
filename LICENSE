@@ -1,6 +1,6 @@
 LICENSE
 
-This package has two parts with different licenses.
+This package has parts with different licenses.
 
 1. Airframe geometry
    The original airframe geometry comes from the "A6m3" model by manilov.ap
@@ -8,12 +8,19 @@ This package has two parts with different licenses.
    (http://creativecommons.org/licenses/by/4.0/). That geometry was changed
    and split for DCS, and is licensed under the same terms (CC BY 4.0).
 
-2. Original work by Team PTO '43
-   The cockpit, animations, textures, objects, gauges and instruments,
-   liveries, and all other original content are licensed under
-   CC BY-NC-ND 4.0 (https://creativecommons.org/licenses/by-nc-nd/4.0/).
+2. Cockpit parts derived from FlightGear
+   The parts that come from the FlightGear A6M2 cockpit and from the
+   FlightGear Aichi M6A by Emmanuel Baranger are under the GNU GPL v2
+   (see the COPYING file).
+
+3. Cockpit parts from the REISEN52 (A6M5) mod
+   Several levers, handles and needles come from this mod. They belong to
+   its author and are not licensed here by Team PTO '43.
+
+4. Original work by Team PTO '43
+   All other original content (flight model, scripts, new parts, textures,
+   liveries) is licensed under CC BY-NC-ND 4.0
+   (https://creativecommons.org/licenses/by-nc-nd/4.0/).
    You may share unchanged copies for non-commercial use, with credit to
    Team PTO '43. You may not sell this content, and you may not distribute
    modified versions of it.
-
-See the LICENSE file for the full license text of each part.
