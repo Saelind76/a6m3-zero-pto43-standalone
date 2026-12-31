@@ -8,7 +8,9 @@ The flight model is still being tested. Please try the aircraft and report any b
 
 ### Known, work in progress
 
-- Flight model in testing.
+- **Radio / ATC:** the radio transmits, but ATC does not reply yet.
+- **Cockpit clickables:** still being refined — some cranks do not always track smoothly and certain switches can overlap each other.
+- **Flight model (EFM):** much more polished than before, but still open for testing — please report any strange behavior you find.
 - The ground crew order to crank the starter does not always work.
 - AI aircraft do not show bullet holes or lose parts.
 
