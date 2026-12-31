@@ -16,8 +16,7 @@ The flight model is still being tested. Please try the aircraft and report any b
 
 - **Custom Sakae 21 engine sound**: custom-built radial engine sound set (exterior and cockpit, starter cranking, clutch, and cough).
 - **Cockpit night lighting**: emissive Japanese instrument faces and cockpit night illumination.
-- **Updated EFM (`Zero_EFM.dll`)**: refined Sakae 21 propulsion, supercharger blower profiles, thermal/cooling, fuel, ground handling, and flight dynamics.
-- **Optional TAIC High Blower package**: separate optional download (`PTO43_A6M3_M32_TAIC_High_Blower_optional.zip`) providing the TAIC high-altitude supercharger curve (default install uses the RAAF blower profile).
+- **Updated EFM (`Zero_EFM.dll`)**: refined Sakae 21 propulsion, thermal/cooling, fuel, ground handling, and flight dynamics.
 - **Pilot guide included**: `Doc/A6M3_M32_Hamp_EFM_Mod_Guide_EN.pdf` (and HTML).
 - **Updated credits and licences**: CC BY-NC-ND 4.0 for Team PTO '43 original work, CC BY 4.0 for the airframe base, GNU GPL v2 for the FlightGear cockpit base.
 
@@ -37,8 +36,7 @@ See [credits.md](credits.md) for the full credits.
 
 1. Download `PTO43_A6M3_M32_Hamp_EFM_BETA_1.3.zip` from the Releases page.
 2. Copy its `mods` folder into your DCS Saved Games folder, usually `%USERPROFILE%\Saved Games\DCS\`, and merge it with the one there. Do not overwrite other mods. It also works as an OvGME package.
-3. *(Optional)* To use the TAIC High Blower supercharger profile instead of the default RAAF profile, download `PTO43_A6M3_M32_TAIC_High_Blower_optional.zip` and install/activate it on top of the main mod.
-4. Start DCS. The aircraft is called "A6M3 Model 32 Hamp (EFM WIP)".
+3. Start DCS. The aircraft is called "A6M3 Model 32 Hamp (EFM WIP)".
 
 To uninstall, delete `mods/aircraft/A6M3-Hamp`.
 
